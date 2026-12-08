@@ -1,0 +1,8 @@
+Put your photos in this folder and name them with numbers:
+
+  1.jpg  2.jpg  3.png  4.webp  ... up to 30
+
+- 8 photos fill the board. With more, 8 are picked at random each game.
+- With fewer, emoji cards fill the gaps.
+- Allowed: jpg, jpeg, png, webp, gif. iPhone HEIC files will NOT show, so convert them to jpg.
+- Keep each photo small (under about 500 KB) so it loads fast.

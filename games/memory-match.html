@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memory Match</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main>
+    <a class="back" href="../index.html">← All games</a>
+    <h1>Memory Match 🃏</h1>
+
+    <section id="lobby" class="panel">
+      <label for="name">Your name</label>
+      <input id="name" maxlength="12" placeholder="e.g. Bub">
+      <button id="create">Create a room</button>
+      <p class="or">or join your partner</p>
+      <input id="code" maxlength="5" placeholder="Room code" autocapitalize="characters">
+      <button id="join" class="alt">Join room</button>
+    </section>
+
+    <p id="status" role="status"></p>
+    <button id="copy" hidden>Copy invite link</button>
+
+    <section id="game" hidden>
+      <div class="scores">
+        <div id="p0" class="score"></div>
+        <div id="p1" class="score"></div>
+      </div>
+      <div id="board"></div>
+      <button id="again" hidden>Play again</button>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="../js/room.js"></script>
+  <script src="../js/memory-match.js"></script>
+</body>
+</html>

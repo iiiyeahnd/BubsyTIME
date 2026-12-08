@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mind Meter</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main>
+    <a class="back" href="../index.html">← All games</a>
+    <h1>Mind Meter 🔮</h1>
+
+    <section id="lobby" class="panel">
+      <label for="name">Your name</label>
+      <input id="name" maxlength="12" placeholder="e.g. Bub">
+      <button id="create">Create a room</button>
+      <p class="or">or join your partner</p>
+      <input id="code" maxlength="5" placeholder="Room code" autocapitalize="characters">
+      <button id="join" class="alt">Join room</button>
+    </section>
+
+    <p id="status" role="status"></p>
+    <button id="copy" hidden>Copy invite link</button>
+
+    <section id="game" class="panel" hidden>
+      <p id="info"></p>
+      <div class="ends"><span id="left"></span><span id="right"></span></div>
+      <div class="meter">
+        <input id="slider" type="range" min="0" max="100" value="50" aria-label="Meter">
+        <div id="target" title="Hidden spot">🎯</div>
+      </div>
+      <p id="clueText"></p>
+      <div id="giverBox">
+        <input id="clue" maxlength="60" placeholder="Type a clue (or say it on call)">
+        <button id="sendClue">Give clue</button>
+        <button id="skip" class="alt">Different scale</button>
+      </div>
+      <button id="lock">Lock in my guess</button>
+      <button id="next">Next round</button>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="../js/room.js"></script>
+  <script src="../js/mind-meter.js"></script>
+</body>
+</html>
